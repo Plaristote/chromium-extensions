@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Super Declusive Machine - votre assistant oculaire",
+  "short_name": "Declusif",
+  "version": "1.1",
+  "description": "Nettoie les pages web et facilite la lecture en les restituant en écriture déclusive.",
+  "author": "Michaël Martín Moro",
+  "permissions": ["activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*/*"],
+      "all_frames": true,
+      "js": ["content_scripts/content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": { "64": "icons/disabled.png" },
+  "action": {
+    "default_icon": {
+      "64": "icons/disabled.png"
+    }
+  },
+  "permissions": ["tabs"]
+}

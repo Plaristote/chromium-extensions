@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Bankrupcy Speedrunner",
+  "version": "1.1",
+  "description": "Cache et insonorise les publicités YouTube sans impacter le revenu des vidéastes.",
+  "author": "Michaël Martín Moro",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*", "*://youtube.com/*"],
+      "js": ["content_scripts/youtube.js"]
+    },
+    {
+      "matches": ["*://*.twitch.tv/*", "*://twitch.tv/*"],
+      "js": ["content_scripts/twitch.js"]
+    }
+  ],
+  "icons": { "64": "icon.png" }
+}

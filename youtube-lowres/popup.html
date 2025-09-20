@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>YouTube Default Quality Setting</title>
+    <style>
+      body {
+          background-color: #222;
+          color: #eee;
+
+          width: 16rem;
+          height: 4rem;
+      }
+    </style>
+    <script type="text/javascript" src="popup.js"></script>
+  </head>
+  <body>
+    <label>Current quality priority:</label>
+    <div id="priority-display">
+    </div>
+
+    <label for="res">Change you preferred quality:</label>
+    <select id="res">
+      <option></option>
+      <option value="144p">144p</option>
+      <option value="240p">240p</option>
+      <option value="360p">360p</option>
+      <option value="480p">480p</option>
+      <option value="720p">720p</option>
+    </select>
+  </body>
+</html>
