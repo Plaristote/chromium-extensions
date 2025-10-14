@@ -11,7 +11,7 @@ function hasSkipButton() {
 }
 
 function muteButton() {
-  return document.querySelector(".ytp-mute-button.ytp-button");
+  return document.querySelector(".ytp-mute-button");
 }
 
 class AdFixer {
