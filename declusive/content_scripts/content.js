@@ -1,8 +1,8 @@
-const regex = /[\.··\-](e|rice|ice|le|lle|ne|nne|fe|se)([\.·]?s)?/gi;
+const regex = /[\.··⋅\-](rice|ice|le|lle|ne|nne|fe|se|euse|e)([\.··⋅]?s)?/gi;
 const punctuation = [undefined, ' ', ' ', ' ', '.', '…', ':', ';', ',', '-', ')', "\n", "\r"];
 const tagBlacklist = ["SCRIPT", "STYLE"];
 const replacers = [
-  { pattern: /tou[\.··\-]te[\.··\-]s/gi, replacement: "tous" },
+  { pattern: /tou[\.··⋅\-]te[\.··⋅\-]s/gi, replacement: "tous" },
   { pattern: /toustes/gi, replacement: "tous" },
   { pattern: /touste/gi, replacement: "tout" },
   { pattern: /celleux/gi, replacement: "ceux" },
